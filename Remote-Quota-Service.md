@@ -19,4 +19,4 @@ Create a file called: `/etc/xinetd.d/dovecot-quota` on your mail server and plac
 
 now restart xinetd: `/etc/init.d/xinetd reload`
 
-No simply test it by using telnet: `telnet <YOUR_MAILSERVER_IP> 6666` to test if you can connect.
+Now simply test tue service by using telnet: `telnet <YOUR_MAILSERVER_IP> 6666` to test if you can successfully connect.
